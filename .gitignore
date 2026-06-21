@@ -69,6 +69,7 @@ bin/
 *.iobj
 *.ipdb
 *.log
+*.TXT
 Makefile
 CMakeCache.txt
 CMakeFiles/

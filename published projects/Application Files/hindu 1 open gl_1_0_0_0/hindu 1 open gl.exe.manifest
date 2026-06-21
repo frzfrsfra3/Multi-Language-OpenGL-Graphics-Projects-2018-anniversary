@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
+  <asmv1:assemblyIdentity name="hindu 1 open gl.exe" version="1.0.0.0" publicKeyToken="27442da0ce9b61f2" language="neutral" processorArchitecture="x86" type="win32" />
+  <application />
+  <entryPoint>
+    <assemblyIdentity name="hindu 1 open gl" version="1.0.0.0" language="neutral" processorArchitecture="x86" />
+    <commandLine file="hindu 1 open gl.exe" parameters="" />
+  </entryPoint>
+  <trustInfo>
+    <security>
+      <applicationRequestMinimum>
+        <PermissionSet Unrestricted="true" ID="Custom" SameSite="site" />
+        <defaultAssemblyRequest permissionSetReference="Custom" />
+      </applicationRequestMinimum>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <!--
+          UAC Manifest Options
+          If you want to change the Windows User Account Control level replace the 
+          requestedExecutionLevel node with one of the following.
+
+        <requestedExecutionLevel  level="asInvoker" uiAccess="false" />
+        <requestedExecutionLevel  level="requireAdministrator" uiAccess="false" />
+        <requestedExecutionLevel  level="highestAvailable" uiAccess="false" />
+
+         If you want to utilize File and Registry Virtualization for backward 
+         compatibility then delete the requestedExecutionLevel node.
+    -->
+        <requestedExecutionLevel level="asInvoker" uiAccess="false" />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentOS>
+      <osVersionInfo>
+        <os majorVersion="5" minorVersion="1" buildNumber="2600" servicePackMajor="0" />
+      </osVersionInfo>
+    </dependentOS>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="Microsoft.Windows.CommonLanguageRuntime" version="4.0.30319.0" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="hindu 1 open gl.exe" size="16384">
+      <assemblyIdentity name="hindu 1 open gl" version="1.0.0.0" language="neutral" processorArchitecture="x86" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+        <dsig:DigestValue>+YkhG643/CKg8xL5vApZp2Ape3E=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="OpenTK.dll" size="4004352">
+      <assemblyIdentity name="OpenTK" version="1.1.0.0" publicKeyToken="BAD199FE84EB3DF4" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+        <dsig:DigestValue>eqh3zK/9MBe+pnmQSyu/YQFpKmA=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+<publisherIdentity name="CN=_\-" issuerKeyHash="7b41124a662fd876faba72914d9de072931bf45f" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" /><DigestValue>HfKwDVDlp8uXlRlM+IQsVunKo+0=</DigestValue></Reference></SignedInfo><SignatureValue>SI6TTEJ8xAFwX27R2mvxonc9hLvz13H4Yavfs9YroHO1EZAy7Fi2Khpuu4ZDVKZkgxO/vMOlP8kM9jPT78W7auu3DWE010lBGn3MYn+PlsAT8Zq2eeYmJTYopMClrUdRsBeeuuY4mMeNOvm2zHCMry/nM1qwpdZswhE/1cnu6b4=</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>qoq118p2JNLpUNytG1k9MmwTNtPHN4coaLIymX/gsR7LWuDx6am+LOGc13SbvEQU8mehE9Mj9JjE8cLEZ2i8y9ezfRjzmebekC73FVk+cd4YxmWjVzxlVneDNG16qBBws3IfMeZ4N1F4Dc76suD1ncUq+EFGZegR6/2NnCv5OiE=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="eda3cae9562c84f84c199597cba7e5500db0f21d" Description="" Url=""><as:assemblyIdentity name="hindu 1 open gl.exe" version="1.0.0.0" publicKeyToken="27442da0ce9b61f2" language="neutral" processorArchitecture="x86" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=_\-</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" /><DigestValue>ctdiZ4Hs0quBXC6hP+wht4T9sL8=</DigestValue></Reference></SignedInfo><SignatureValue>RDZ3CwBpMEuwkQ4ivyo60UP2vdYoCLdp5ibZNghGwDM/UgQDJBPaizR82lOLaWTxHc3oRsu3Fk4DKq/04xHNQytANS/lMgFiXspJ+5fwgJ87wVQmJBXDLMtz0gma2BNzaN/6Mj+u4o6A0e/yzGN+nnswR+eHYFvrOEtsyXL6nb0=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>qoq118p2JNLpUNytG1k9MmwTNtPHN4coaLIymX/gsR7LWuDx6am+LOGc13SbvEQU8mehE9Mj9JjE8cLEZ2i8y9ezfRjzmebekC73FVk+cd4YxmWjVzxlVneDNG16qBBws3IfMeZ4N1F4Dc76suD1ncUq+EFGZegR6/2NnCv5OiE=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIBpTCCAQ6gAwIBAgIQGQ/Pd4V/aq9BXU1ef53Y3TANBgkqhkiG9w0BAQUFADARMQ8wDQYDVQQDHgYAXwBcAC0wHhcNMTcxMjEzMDEzMTU4WhcNMTgxMjEzMDczMTU4WjARMQ8wDQYDVQQDHgYAXwBcAC0wgZ8wDQYJKoZIhvcNAQEBBQADgY0AMIGJAoGBAKqKtdfKdiTS6VDcrRtZPTJsEzbTxzeHKGiyMpl/4LEey1rg8empvizhnNd0m7xEFPJnoRPTI/SYxPHCxGdovMvXs30Y85nm3pAu9xVZPnHeGMZlo1c8ZVZ3gzRteqgQcLNyHzHmeDdReA3O+rLg9Z3FKvhBRmXoEev9jZwr+TohAgMBAAEwDQYJKoZIhvcNAQEFBQADgYEADRpJ05Ps34OHsbX55rovwBVRxuzf7IYhdYOWte8NRoBwpl1x7n8TU7SgWFogdmPRAlG2332JPvSf11iiUDKGI1hUj3QzrUtThcSr8Oddy+HuUoxa8UCTONJ690W2DA8DonlZsyJMg6zc9OZh+FLbLfeSjdV6xlCrMckIMuSodvU=</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>
